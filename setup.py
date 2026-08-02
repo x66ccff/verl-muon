@@ -61,14 +61,14 @@ this_directory = Path(__file__).parent
 long_description = (this_directory / "README.md").read_text()
 
 setup(
-    name="muon-agent-rl-supplementary",
+    name="verl-muon",
     version=__version__,
     package_dir={"": "."},
     packages=find_packages(where="."),
     url="",
     license="Apache 2.0",
     python_requires=">=3.10",
-    description="Supplementary code for Muon-based agent reinforcement learning experiments",
+    description="Official code for Muon-based agent reinforcement learning experiments",
     install_requires=install_requires,
     extras_require=extras_require,
     package_data={

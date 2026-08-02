@@ -1,6 +1,6 @@
 # Experiment Launch Scripts
 
-This directory is the recommended entry point for the supplementary code. The
+This directory is the recommended entry point for the experiment code. The
 scripts normalize default launch parameters to the paper setup without changing
 the optimizer, loss, rollout, or environment logic.
 

@@ -6,9 +6,9 @@ requires = [
 build-backend = "setuptools.build_meta"
 
 [project]
-name = "muon-agent-rl-supplementary"
+name = "verl-muon"
 
-description = "Supplementary code for Muon-based agent reinforcement learning experiments"
+description = "Official code for Muon-based agent reinforcement learning experiments"
 license = {file = "LICENSE"}
 readme = {file = "README.md", content-type = "text/markdown"}
 requires-python = ">=3.10"

@@ -1,6 +1,6 @@
 # Environment Setup
 
-The supplementary package includes the two environments used in the paper:
+This repository includes the two environments used in the paper:
 ALFWorld and WebShop. Other environment adapters from the development codebase
 are omitted so the artifact stays focused on the reported experiments.
 

@@ -1,6 +1,8 @@
-# Supplementary Code: When Does Muon Help Agentic Reinforcement Learning?
+# verl-muon: When Does Muon Help Agentic Reinforcement Learning?
 
-This package contains the code used for the experiments in
+[![arXiv](https://img.shields.io/badge/arXiv-2607.16169-b31b1b.svg)](https://arxiv.org/abs/2607.16169)
+
+This repository contains the official implementation and experiment code for
 ["When Does Muon Help Agentic Reinforcement Learning?"](https://arxiv.org/abs/2607.16169).
 It is based on a veRL/HybridFlow-style agent-training stack with ALFWorld and
 WebShop environments, plus a local Muon optimizer fallback for matrix
@@ -82,10 +84,11 @@ GPU environment, model cache, and environment assets described above.
 
 ## Acknowledgements
 
-This repository was developed on top of and extends the codebases of
-[verl](https://github.com/verl-project/verl),
-[verl-agent](https://github.com/langfengQ/verl-agent),
-[GiGPO](https://github.com/langfengQ/verl-agent/tree/master/gigpo), and
-[GraphGPO](https://github.com/langfengQ/verl-agent/tree/master/recipe/GraphGPO).
-We thank their authors and contributors for making their work publicly
-available.
+This repository builds on [verl](https://github.com/verl-project/verl) and
+[verl-agent](https://github.com/langfengQ/verl-agent). It also uses the official
+implementations of [GiGPO](https://arxiv.org/abs/2505.10978)
+([code](https://github.com/langfengQ/verl-agent)) and
+[GraphGPO](https://arxiv.org/abs/2605.26684)
+([code](https://github.com/langfengQ/verl-agent/tree/master/recipe/GraphGPO)).
+We sincerely thank their authors and contributors for making these codebases
+and methods publicly available.
