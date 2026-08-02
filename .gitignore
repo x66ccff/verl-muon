@@ -1,0 +1,10 @@
+.DS_Store
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+wandb/
+logs/
+outputs/
+checkpoints/
+agent_system/environments/env_package/webshop/webshop/web_agent_site/envs/chromedriver

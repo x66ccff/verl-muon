@@ -1,0 +1,62 @@
+hydra:
+  searchpath:
+    - file://verl/trainer/config
+
+defaults:
+  - ppo_trainer
+  - _self_
+
+data:
+  gen_batch_size: ${data.train_batch_size}
+
+reward_model:
+  reward_manager: episode
+  overlong_buffer:
+    enable: False
+    len: 0
+    penalty_factor: 0.0
+    log: False
+
+algorithm:
+  adv_estimator: graphgpo
+  gamma: 0.10
+  graphgpo:
+    step_advantage_w: 1.0
+    episode_advantage_w: 1.0
+    mode: "mean_std_norm"
+    enable_similarity: False
+    similarity_thresh: 0.95
+    normalize_distance: False
+  bellnova:
+    critic_gamma: 1.0
+    critic_lam: 0.95
+    actor_lam: 0.0
+    norm_adv: True
+    actor_critic_adv_w: 0.0
+    actor_critic_adv_warmup_steps: 0
+    actor_critic_adv_ramp_steps: 0
+    graph_enable: True
+    graph_alpha: 0.10
+    graph_warmup_steps: 10
+    similarity_threshold: 0.85
+    similarity_temperature: 0.20
+    max_budget_gap: 2
+    cliff_epsilon: 0.35
+    cliff_beta: 1.0
+    uncertainty_scale: 0.50
+    uncertainty_min: 0.05
+    max_nodes_per_prompt: 512
+  filter_groups:
+    enable: False
+    metric: null
+    max_num_gen_batches: 0
+
+env:
+  webshop:
+    observation_mode: text_rich
+
+trainer:
+  project_name: verl-graphgpo
+  val_out: False
+  val_only: False
+  test_only: False
