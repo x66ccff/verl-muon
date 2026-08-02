@@ -150,6 +150,22 @@ Full experiment runs require GPUs, model weights, and the corresponding ALFWorld
 or WebShop assets. These materials are secondary to the reusable Muon optimizer
 implementation linked above.
 
+## Citation
+
+If you find this work useful, please cite our paper:
+
+```bibtex
+@misc{ruan2026doesmuonhelpagentic,
+  title         = {When Does Muon Help Agentic Reinforcement Learning?},
+  author        = {Kai Ruan and Jinghao Lin and Zihe Huang and Ziqi Zhou and Qianshan Wei and Xuan Wang and Hao Sun},
+  year          = {2026},
+  eprint        = {2607.16169},
+  archivePrefix = {arXiv},
+  primaryClass  = {cs.LG},
+  url           = {https://arxiv.org/abs/2607.16169}
+}
+```
+
 ## Acknowledgements
 
 This repository builds on [verl](https://github.com/verl-project/verl) and
