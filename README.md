@@ -8,6 +8,14 @@ It is based on a veRL/HybridFlow-style agent-training stack with ALFWorld and
 WebShop environments, plus a local Muon optimizer fallback for matrix
 parameters.
 
+## Muon Across Scales and Objectives
+
+[![Figure 4: validation success across model scales and objectives](assets/figure-4-muon-scale-comparison.png)](https://arxiv.org/abs/2607.16169)
+
+*Figure 4. Configuration-matched comparisons across model scales and objectives.
+Muon reaches strong validation success earlier in several settings, while the
+margin narrows as performance approaches saturation.*
+
 ## What To Read First
 
 - `REPRODUCE.md`: maps paper figures/tables to launch scripts.
